@@ -1,0 +1,5 @@
+x11-libs/qt-core -qt3support
+x11-libs/qt-sql mysql
+
+# 2009-07-21 Dep of rrdtool
+x11-libs/cairo svg

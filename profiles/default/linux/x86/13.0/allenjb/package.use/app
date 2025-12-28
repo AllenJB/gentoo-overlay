@@ -1,0 +1,6 @@
+# Don't disable vhosts for webalizer. It's only purpose seems to be
+#  to ensure that the default directory exists
+app-admin/webalizer geoip xtended
+
+app-eselect/eselect-php apache2 fpm
+app-portage/eix -deprecated

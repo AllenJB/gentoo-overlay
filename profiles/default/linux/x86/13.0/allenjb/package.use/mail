@@ -1,0 +1,5 @@
+mail-filter/sqlgrey mysql
+mail-filter/amavisd-new dkim mysql razor spamassassin
+mail-filter/spamassassin mysql tools
+mail-filter/dcc rrdtool
+mail-client/squirrelmail mysql

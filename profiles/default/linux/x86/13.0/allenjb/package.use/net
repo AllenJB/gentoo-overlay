@@ -1,0 +1,8 @@
+www-misc/awstats geoip
+# 2008-11-22 Temporarily disable deflate because it fails to build (bug #247198)
+#net-ftp/proftpd deflate mysql sitemisc softquota opensslcrypt
+net-ftp/proftpd -deflate mysql sitemisc softquota openssl opensslcrypt
+net-irc/weechat -spell
+net-irc/quassel -dbus -oxygen -X
+net-p2p/rtorrent color daemon
+net-analyzer/munin irc mysql

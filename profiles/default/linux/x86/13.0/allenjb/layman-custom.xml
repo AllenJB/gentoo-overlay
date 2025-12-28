@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<repositories version="1.0">
+	<repo priority="50" quality="experimental" status="unofficial">
+		<name>allenjb</name>
+		<description>AllenJB's personal overlay</description>
+		<homepage>https://trac.allenjb.me.uk/overlay</homepage>
+		<owner>
+			<email>overlay@allenjb.me.uk</email>
+		</owner>
+		<source type="git">git@bitbucket.org:allenjb/overlay.git</source>
+	</repo>
+</repositories>
+

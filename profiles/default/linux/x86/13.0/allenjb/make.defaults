@@ -1,0 +1,46 @@
+ALLENJBS_PROFILE="yes"
+CUSTOM_PROFILE="yes"
+
+USE_PROFILE="-berkdb -gdbm -gpm -qt3support -introspection"
+
+USE="${USE_PROFILE} mmx sse sse2
+	acl apache2 bash-completion bzip2 cairo contrast fontconfig gdk-pixbuf gif jpeg jpeg2k i18n idn ithreads 
+	lzma -openmp png pdf python3 subversion svg threads tiff truetype vhosts webdev-neon webp"
+
+CPU_FLAGS_X86="mmx sse sse2"
+
+APACHE2_MODULES="actions alias auth_basic auth_digest authn_anon authn_dbd authn_dbm
+        authn_default authn_file authz_dbm authz_default authz_groupfile authz_host
+        authz_owner authz_user autoindex cache cgi cgid dbd deflate dir
+        disk_cache env expires ext_filter file_cache filter headers ident imagemap
+        include info log_config logio macro mem_cache mime mime_magic negotiation proxy
+        proxy_fcgi rewrite setenvif so
+        status unique_id userdir usertrack vhost_alias"
+
+APACHE2_MPMS="worker"
+
+LINGUAS="en"
+
+CONFIG_PROTECT_MASK="${CONFIG_PROTECT_MASK} /etc/init.d /usr/share/X11/xkb"
+
+EMERGE_DEFAULT_OPTS="--ask --ask-enter-invalid -vt --alphabetical --autounmask=n"
+FEATURES="${FEATURES} -config-protect-if-modified parallel-fetch -preserve-libs protect-owned 
+	sandbox split-log split-elog strict userfetch userpriv usersandbox"
+
+PORTAGE_RSYNC_EXTRA_OPTS="--exclude-from=/etc/portage/profile.link/rsync_excludes"
+
+FETCHCOMMAND="/usr/bin/wget -t 2 -T 10 --passive-ftp -O \"\${DISTDIR}/\${FILE}\" \"\${URI}\""
+RESUMECOMMAND="/usr/bin/wget -c -t 2 -T 10 --passive-ftp -O \"\${DISTDIR}/\${FILE}\" \"\${URI}\""
+
+PORT_LOGDIR=/var/log/portage
+PORTAGE_ELOG_CLASSES="warn error log"
+PORTAGE_ELOG_SYSTEM="save mail save_summary echo"
+
+GENTOO_MIRRORS="
+        http://www.mirrorservice.org/sites/www.ibiblio.org/gentoo
+        http://mirror.switch.ch/mirror/gentoo/
+        http://pandemonium.tiscali.de/pub/gentoo/
+"
+
+# PYTHON_TARGETS="python2_7 python3_4"
+PHP_TARGETS="php5-6 php7-1"

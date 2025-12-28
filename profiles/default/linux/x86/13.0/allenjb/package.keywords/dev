@@ -1,0 +1,23 @@
+=dev-db/mariadb-10.1* x86
+
+# Optional for SpamAssassin
+~dev-perl/Mail-DKIM-0.31 x86
+~dev-perl/Encode-Detect-1.00 x86
+~dev-perl/Encode-Detect-1.01 x86
+
+dev-php5/ZendFramework x86
+
+dev-php/PEAR-DB_DataObject x86
+dev-php/pecl-imagick x86
+
+dev-util/colorsvn x86
+
+~dev-perl/MIME-Charset-1.008 x86
+~dev-perl/MIME-EncWords-1.012 x86
+~virtual/perl-Encode-2.40 x86
+~perl-core/Encode-2.40-r1 x86
+
+dev-lang/php x86
+
+~dev-libs/libuv-1.8.0 x86
+=dev-libs/icu-57* x86

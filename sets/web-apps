@@ -1,0 +1,4 @@
+#>=mail-client/squirrelmail-1.4.19
+#>=www-apps/wordpress-3.5.1
+#>=dev-db/phpmyadmin-3.5.8
+>=www-apps/postfixadmin-2.3.6

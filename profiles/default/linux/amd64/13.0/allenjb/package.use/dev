@@ -1,0 +1,28 @@
+dev-db/mariadb profiling
+dev-db/sqlite icu
+
+dev-python/pyzor pyzord
+
+dev-lang/python gdbm sqlite
+
+dev-ruby/activerecord mysql
+
+dev-libs/xmlrpc-c -cgi
+dev-libs/openssl rfc3779
+
+dev-vcs/subversion -apache2 -dso extras perl python
+
+dev-php/PEAR-MDB2 mysql mysqli sqlite
+
+#[ebuild  NS    ]   dev-lang/php-7.0.4:7.0::gentoo [5.6.16:5.6::gentoo]
+# USE="apache2 -bcmath -berkdb bzip2 calendar -cdb -cgi -cjk cli crypt ctype curl -debug -embed -enchant -exif -fileinfo filter (-firebird) -flatfile -fpm -frontbase ftp gd -gdbm -gmp hash iconv imap -inifile intl -iodbc ipv6 
+#    json -kerberos -ldap -ldap-sasl -libedit (-libressl) mhash mysql mysqli nls -oci8-instant-client -odbc opcache pcntl pdo phar -phpdbg posix -postgres -qdbm readline -recode 
+#    (-selinux) session -sharedmem simplexml -snmp soap sockets -spell sqlite ssl -systemd -sysvipc threads -tidy tokenizer truetype unicode -vpx -wddx xml xmlreader -xmlrpc xmlwriter -xpm -xslt zip zlib" 13,699 KiB
+
+
+dev-lang/php:5.6 apache2 -fpm calendar ctype curl curlwrappers -fileinfo filter ftp gd hash imap intl json mhash mysql mysqli pcntl pdo posix simplexml soap sockets sqlite sqlite3 suhosin tokenizer truetype xml xmlreader xmlwriter xsl zip
+dev-lang/php:7.0 -apache2 fpm bcmath calendar ctype curl curlwrappers -fileinfo filter ftp gd hash imap intl json mhash mysql mysqli pcntl pdo posix simplexml soap sockets sqlite tokenizer truetype xml xmlreader xmlwriter xslt zip
+dev-lang/php:7.1 -apache2 fpm bcmath calendar ctype curl curlwrappers -fileinfo filter ftp gd hash imap intl json mhash mysql mysqli pcntl pdo posix simplexml soap sockets sqlite tokenizer truetype xml xmlreader xmlwriter xslt zip
+
+# reqd for pma: ctype pcre session unicode
+

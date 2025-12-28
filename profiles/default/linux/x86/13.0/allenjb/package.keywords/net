@@ -1,0 +1,6 @@
+net-irc/weechat x86
+net-p2p/rtorrent x86
+net-libs/libtorrent x86
+
+=net-libs/nodejs-5* x86
+=net-libs/http-parser-2.6* x86

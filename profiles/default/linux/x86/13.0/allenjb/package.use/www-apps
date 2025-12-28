@@ -1,0 +1,4 @@
+www-apps/trac enscript fastcgi mysql silvercity sqlite subversion
+www-apps/viewcvs cvsgraph enscript
+www-apps/postfixadmin mysql
+www-apps/mediawiki mysql

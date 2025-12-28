@@ -1,0 +1,14 @@
+mail-filter/amavisd-new
+mail-filter/dcc
+mail-filter/razor
+mail-filter/spamassassin
+mail-filter/sqlgrey
+mail-mta/postfix
+net-mail/dovecot
+dev-python/pyzor
+#dev-perl/IP-Country
+#dev-perl/Mail-DKIM
+#dev-perl/Mail-DomainKeys
+#dev-perl/Mail-SPF-Query
+#dev-perl/Net-Ident
+

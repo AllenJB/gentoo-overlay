@@ -1,0 +1,131 @@
+app-accessibility/
+app-benchmarks/
+app-cdr/
+app-emacs/
++ app-emulation/xen**
++ app-emaultion/xen-tools**
+app-emulation/**
+app-laptop/
+app-mobilephone/
+app-office/
+app-pda/
+app-vim/
+app-xemacs/
+dev-ada/
+dev-dotnet/
+dev-embedded/
+dev-games/
+dev-haskell/
+dev-java/
+dev-lisp/
+dev-ml/
+dev-php4/
+dev-scheme/
++ dev-tcltk/expect**
+dev-tcltk/**
+dev-tex/
+dev-texlive/
+dev-tinyos/
+games-*/
+gnome-*/
+gnustep-*/
+gpe-*/
+lxde-*/
+kde-*/
++ mail-client/squirrelmail**
++ mail-client/mailx**
++ mail-client/mailx-support**
++ mail-client/nail**
++ mail-client/mutt**
+mail-client/**
+media-plugins/
+media-radio/
+media-sound/
+media-tv/
+media-video/
+net-dialup/
++ net-fs/nfs-utils**
+net-fs/**
++ net-im/bitlbee**
+net-im/**
+#net-nds/
+net-news/
+net-nntp/
+net-print/
+net-proxy/
+net-voip/
+net-wireless/
+net-zope/
+rox-*/
+sci-*/
+# + sys-boot/grub**
+sys-boot/
+sys-cluster/
+sys-freebsd/
++ sys-kernel/linux-headers**
++ sys-kernel/gentoo-sources**
+#+ sys-kernel/vanilla-sources**
++ sys-kernel/xen-sources**
+sys-kernel/**
+sys-power/
+x11-apps/
+x11-base/
+x11-drivers/
++ x11-libs/qt-core**
++ x11-libs/qt-script**
++ x11-libs/qt-sql**
++ x11-libs/cairo**
++ x11-libs/pango**
++ x11-libs/pixman**
+x11-libs/**
++ x11-misc/util-macros**
++ x11-misc/shared-mime-info**
++ x11-misc/xdg-user-dirs**
+x11-misc/**
+x11-plugins/
+x11-proto/
+x11-terms/
+x11-themes/
+x11-wm/
+xfce-*/
+
+## Profiles
+profiles/default-bsd
+profiles/embedded
+profiles/default-darwin
+profiles/obsolete
+profiles/uclibc
+profiles/default-linux
+
+# New format profiles
+profiles/arch/alpha
+profiles/arch/amd64
+profiles/arch/arm
+profiles/arch/hppa
+profiles/arch/ia64
+profiles/arch/m68k
+profiles/arch/mips
+profiles/arch/powerpc
+profiles/arch/s390
+profiles/arch/sh
+profiles/arch/sparc
+profiles/default/linux/alpha
+profiles/default/linux/amd64
+profiles/default/linux/arm
+profiles/default/linux/hppa
+profiles/default/linux/ia64
+profiles/default/linux/m68k
+profiles/default/linux/mips
+profiles/default/linux/powerpc
+profiles/default/linux/s390
+profiles/default/linux/sh
+profiles/default/linux/sparc
+profiles/default/bsd
+profiles/prefix
+
+## Really fine filters
+net-p2p/gtorrentviewer
+net-p2p/ktorrent
+net-p2p/qbittorrent
+net-p2p/qtorrent
+

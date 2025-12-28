@@ -1,0 +1,19 @@
+=dev-db/mariadb-10.1* amd64
+
+# Optional for SpamAssassin
+~dev-perl/Mail-DKIM-0.31 amd64
+~dev-perl/Encode-Detect-1.01 amd64
+
+dev-php/pecl-imagick amd64
+
+dev-util/colorsvn amd64
+
+~dev-perl/MIME-Charset-1.008 amd64
+~dev-perl/MIME-EncWords-1.012 amd64
+~virtual/perl-Encode-2.40 amd64
+~perl-core/Encode-2.40-r1 amd64
+
+dev-lang/php amd64
+
+~dev-libs/libuv-1.8.0 amd64
+=dev-libs/icu-57* amd64
